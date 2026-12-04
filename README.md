@@ -1,88 +1,43 @@
-# Salar Ahmed Mirza
+## Profile
 
-**AI Engineer** | **Python • FastAPI • LangGraph • React.js**
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sallarmirza"><img src="https://www.gitskins.com/api/section/hero?username=sallarmirza&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110277802%3Fu%3Dcd2bd9e444ab64b5d80b63afa20cc2a8f8aca1ed%26v%3D4" alt="sallarmirza hero visual" /></a>
+</p>
 
-I’m an **AI Engineer focused on building production-ready AI applications, backend systems, and full-stack products**. I work primarily with Python, FastAPI, LangGraph, and React.js, with an interest in LLM applications, intelligent agents, RAG systems, and scalable software architecture.
+**Salar Ahmed Mirza** · Frontend or full-stack engineer
 
-I enjoy turning complex problems into **clean, maintainable, and practical software solutions**.
+## Activity
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sallarmirza&theme=zen" alt="sallarmirza contribution activity" />
+</p>
 
-## 🚀 About Me
+## About
 
-* 🔭 **Currently Working On:** AI-powered applications and full-stack systems
-* 🧠 **Focused On:** LLM applications, AI agents, RAG, backend engineering, and API development
-* 🛠️ **Building With:** Python, FastAPI, LangGraph, LangChain, React.js, and modern databases
-* 🌱 **Currently Learning:** System design, cloud architecture, and production AI engineering
-* 💡 **Interested In:** AI infrastructure, scalable architectures, developer experience, and performance optimization
-* 🎯 **Goal:** Build reliable AI products and contribute to meaningful open-source projects
+> Full Stack Developer | JavaScript &amp; Python | React.js, FastAPI, Django | Exploring ML &amp; AI 🚀
 
----
+- 📍 Based in **Islamabad**
+- 👥 **4** followers · **8** following
 
-## 🛠️ Tech Stack
+*Small, useful work over vague claims.*
 
-### 🤖 AI & Machine Learning
+## Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) `PowerShell`
 
-**AI:** LLM Applications • AI Agents • RAG • Prompt Engineering • Embeddings • Model Integration
+## Signals
 
-### ⚙️ Backend Development
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=sallarmirza&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F110277802%3Fu%3Dcd2bd9e444ab64b5d80b63afa20cc2a8f8aca1ed%26v%3D4" alt="sallarmirza stats visual" />
+</p>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+**repos:** 31 · **stars:** 0 · **contributions:** 464 · **followers:** 4
 
-**Backend:** REST APIs • Authentication • API Architecture • Async Programming • Service Layer Architecture
+## Projects
 
-### 💻 Frontend Development
+- **[Ai-WebClaw](https://github.com/sallarmirza/Ai-WebClaw)** — Featured public work · ⭐ 0
+- **[Cv-Manager](https://github.com/sallarmirza/Cv-Manager)** — The Webapp that allows you to create and review your cv · ⭐ 0
+- **[Salar-Portfolio](https://github.com/sallarmirza/Salar-Portfolio)** — Featured public work · ⭐ 0
+- **[Ibrahim-portfolio-1](https://github.com/M-Ibrahim-k/Ibrahim-portfolio-1)** — Featured public work · ⭐ 0
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-
-### 🗄️ Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)
-
-### 🔧 Tools & Technologies
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sallarmirza&show_icons=true&theme=tokyonight&hide_border=false&border_radius=15&count_private=true" height="180" alt="GitHub Stats"/>
-
-<img src="https://streak-stats.demolab.com?user=Sallarmirza&theme=algolia&hide_border=false&border_radius=15" height="180" alt="GitHub Streak"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sallarmirza&theme=tokyonight&hide_border=false&border_radius=15&layout=compact&langs_count=8" height="180" alt="Top Languages"/>
-
-</div>
-
----
-
-## 📫 Connect With Me
-
-I'm always interested in **AI engineering, backend development, interesting technical problems, and building useful products**.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/sallarmirza/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:sallarmirzax@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Sallarmirza)
-
----
-
-### 💭 *Build. Learn. Improve. Repeat.*
+<p align="center"><sub>Salar Ahmed Mirza · <a href="https://www.gitskins.com/readme-generator?template=community-minimalissia-k453">Minimalissia</a> template by <a href="https://www.gitskins.com/creators/canvabouys">@canvabouys</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sallarmirza">GitSkins</a></sub></p>
